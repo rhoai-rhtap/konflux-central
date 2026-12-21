@@ -2,3 +2,4 @@
   sync-repositories:
     - name: "rhoai-rhtap/odh-ai-fifth-demo"
     - name: "rhoai-rhtap/odh-ai-sixth-demo"
+    - name: "red-hat-data-services/odh-testing-rhel10"
