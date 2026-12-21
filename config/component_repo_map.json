@@ -232,5 +232,8 @@
   },
   "workload-variant-autoscaler": {
     "odh-workload-variant-autoscaler-controller": "rhoai/odh-workload-variant-autoscaler-controller-rhel9"
+  },
+  "odh-testing-rhel10": {
+    "odh-testing-dummy": "rhoai/odh-testing-dummy-rhel10"
   }
 }
